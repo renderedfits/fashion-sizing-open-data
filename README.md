@@ -1,39 +1,52 @@
-# Fashion sizing open data (Rendered Fits)
+# Rendered Fits — Open Fashion Sizing Datasets (CC BY 4.0)
 
-Four open datasets on how fashion stores present size and fit online, published by [Rendered Fits](https://www.renderedfits.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each has a DOI on Zenodo, so you can cite it directly. Mirrors are on Hugging Face and Kaggle.
+Open empirical benchmarks published by **[Rendered Fits Ltd](https://www.renderedfits.com/)** (UK Companies House 16922551) on how fashion stores publish size charts, fit information, AI crawler rules, and sizing data for AI shopping assistants.
 
-| Dataset | What it covers | DOI | Page |
-|---|---|---|---|
-| [Shopify Size Chart Report 2026](data/size-chart-report-2026/) | Size charts, fit notes and model information on 829 Shopify fashion stores (107,138 sized products, 24 Sep 2026) | [10.5281/zenodo.24165866](https://doi.org/10.5281/zenodo.24165866) | [renderedfits.com/size-chart-report-2026](https://www.renderedfits.com/size-chart-report-2026/) |
-| [Sizing information by category](data/sizing-by-category-2026/) | Measurements, sizing advice, model size and fit notes in product descriptions, by garment category (459 stores, 74,111 sized products, 21 Oct 2026) | [10.5281/zenodo.24165871](https://doi.org/10.5281/zenodo.24165871) | [renderedfits.com/virtual-try-on-for](https://www.renderedfits.com/virtual-try-on-for/) |
-| [AI Sizing Study 2026](data/ai-sizing-study-2026/) | What AI shopping assistants receive about size for one product from each of 1,383 UK and US Shopify clothing stores (anonymised, 21–22 Oct 2026) | [10.5281/zenodo.24165873](https://doi.org/10.5281/zenodo.24165873) | [renderedfits.com/ai-sizing-study-2026](https://www.renderedfits.com/ai-sizing-study-2026/) |
-| [UK size 12 measurements](data/uk-size-12-measurements-2026/) | Bust, waist and hip ranges for UK women's sizes 8 to 18 across 26 retailer size charts (12 Nov 2026) | [10.5281/zenodo.24165875](https://doi.org/10.5281/zenodo.24165875) | [renderedfits.com/uk-size-12-measurements](https://www.renderedfits.com/uk-size-12-measurements/) |
+- **Data licence**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (credit "Rendered Fits" with link to `source_url`, date and sample)
+- **Code licence** (`loader.py`): MIT
+- **Canonical Open Data Catalogue**: <https://www.renderedfits.com/open-data/>
+- **Shopper Sizing MCP Server**: `https://mcp.renderedfits.com/mcp`
+- **Open Data MCP Server**: `https://www.renderedfits.com/mcp` (<https://www.renderedfits.com/mcp-server/>)
 
-## Headline findings
+> Each dataset describes its own sample and date. Do not combine figures across separate studies. For `uk-size-12-ranges-2026`, CC BY 4.0 covers Rendered Fits' calculated ranges and medians only; individual retailer figures belong to each retailer and remain on their source pages.
 
-- Only **31.6%** of 829 Shopify fashion stores had a size chart readable as text on the page; 27.1% published it as an image and 27.7% had none.
-- Only **20.3%** of sized products said how they fit, and **73.8%** of stores never gave the model's size or height.
-- On the average store, **70%** of sized product descriptions gave no measurement, no sizing advice and no model size.
-- **80%** of 1,383 UK and US Shopify clothing stores sent AI shopping assistants no size information for the product sampled.
-- A UK women's size 12 is a bust of **92 to 97 cm**, a waist of **74 to 80 cm** and hips of **99 to 108 cm** across 26 retailer size charts (middle values 94, 76 and 102 cm).
+## Included datasets (12 tables)
 
-Method and limits for each dataset are on its page and in its folder. None is a random sample of all stores; each is a dated snapshot.
+| Dataset | Rows | Date | Zenodo DOI | Canonical page |
+| --- | ---: | --- | --- | --- |
+| `data/size-chart-report-2026.csv` / `.parquet` | 15 | 2026-09-24 | [10.5281/zenodo.24165866](https://doi.org/10.5281/zenodo.24165866) | [Source](https://www.renderedfits.com/size-chart-report-2026/) |
+| `data/sizing-by-category-2026.csv` / `.parquet` | 11 | 2026-10-21 | [10.5281/zenodo.24165871](https://doi.org/10.5281/zenodo.24165871) | [Source](https://www.renderedfits.com/virtual-try-on-for/#data) |
+| `data/ai-sizing-study-2026.csv` / `.parquet` | 1,383 | 2026-10-21/2026-10-22 | [10.5281/zenodo.24165873](https://doi.org/10.5281/zenodo.24165873) | [Source](https://www.renderedfits.com/ai-sizing-study-2026/) |
+| `data/ai-crawler-access-shopify-fashion-2026.csv` / `.parquet` | 1,629 | 2026-11-23 | [10.5281/zenodo.24465003](https://doi.org/10.5281/zenodo.24465003) | [Source](https://www.renderedfits.com/ai-crawler-access-fashion-2026/) |
+| `data/uk-size-12-ranges-2026.csv` / `.parquet` | 6 | 2026-11-12 | [10.5281/zenodo.24165875](https://doi.org/10.5281/zenodo.24165875) | [Source](https://www.renderedfits.com/uk-size-12-measurements/) |
+| `data/statistics.csv` / `.parquet` | 24 | 2026-11-25 | — | [Source](https://www.renderedfits.com/open-data/statistics.json) |
+| `data/copilot-citations-grounding-queries-2026.csv` / `.parquet` | 27 | 2026-05-18/2026-11-17 | — | [Source](https://www.renderedfits.com/copilot-citations-fashion-study-2026/) |
+| `data/copilot-citations-cited-pages-2026.csv` / `.parquet` | 51 | 2026-05-18/2026-11-17 | — | [Source](https://www.renderedfits.com/copilot-citations-fashion-study-2026/) |
+| `data/outfit-suggestions-2026.csv` / `.parquet` | 188 | 2026-11-25 | — | [Source](https://www.renderedfits.com/outfit-suggestions-study-2026/) |
+| `data/anthropometric-sim-cross-brand-fit-failure-matrix.csv` / `.parquet` | 3,422 | 2026-12-04 | — | [Source](https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/) |
+| `data/anthropometric-sim-dimensionality-entropy-curve.csv` / `.parquet` | 5 | 2026-12-04 | — | [Source](https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/) |
+| `data/anthropometric-sim-split-size-conflict-atlas.csv` / `.parquet` | 59 | 2026-12-04 | — | [Source](https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/) |
 
-## Mirrors
+### Track 1 GPU Anthropometric Fit Simulation included
 
-- Hugging Face: [shopify-size-chart-report-2026](https://huggingface.co/datasets/renderedfits/shopify-size-chart-report-2026), [shopify-sizing-by-category-2026](https://huggingface.co/datasets/renderedfits/shopify-sizing-by-category-2026), [ai-sizing-study-2026](https://huggingface.co/datasets/renderedfits/ai-sizing-study-2026), [uk-size-12-measurements-2026](https://huggingface.co/datasets/renderedfits/uk-size-12-measurements-2026)
-- Kaggle: [shopify-size-chart-report-2026](https://www.kaggle.com/datasets/renderedfits/shopify-size-chart-report-2026), [shopify-product-sizing-info-by-category-2026](https://www.kaggle.com/datasets/renderedfits/shopify-product-sizing-info-by-category-2026), [ai-sizing-study-2026-anonymised](https://www.kaggle.com/datasets/renderedfits/ai-sizing-study-2026-anonymised), [uk-womens-size-12-measurements-2026](https://www.kaggle.com/datasets/renderedfits/uk-womens-size-12-measurements-2026)
-- Summary of all the figures: [Clothing Size and Fit Statistics 2026](https://www.renderedfits.com/clothing-size-statistics-2026/)
-- Machine-readable catalogue: [renderedfits.com/open-data/catalog.json](https://www.renderedfits.com/open-data/catalog.json)
+Bundled directly from `anthropometric-fit-simulation-2026/` (3 CSV/Parquet tables, 16 supporting artifacts).
 
-## How to cite
+## Quickstart (Python 3, zero dependencies)
 
-Cite the dataset you use with its DOI, for example:
+```bash
+python3 loader.py --check
+```
 
-> Rendered Fits (2026). Shopify Size Chart Report 2026: size charts, fit notes and model information on 829 Shopify fashion stores. Zenodo. https://doi.org/10.5281/zenodo.24165866
+```python
+from loader import list_datasets, load_dataset, load_statistics, citation
 
-Reuse is free under CC BY 4.0 with a link to the source page. For the UK size 12 data, the licence covers our calculated ranges and middle values; each retailer's own figures belong to that retailer.
+for item in list_datasets():
+    print(item["id"], item["rows"], item["doi"])
 
-## About
+study = load_dataset("ai-sizing-study-2026")
+print(citation("ai-sizing-study-2026"))
+```
 
-Rendered Fits makes a Shopify app for fashion brands: size recommendations from each product's own size chart, plus optional AI try-on images. Rendered Fits Limited, England and Wales, company 16922551. Free tools: [clothing size converter](https://www.renderedfits.com/clothing-size-converter/), [size chart template](https://www.renderedfits.com/how-to-make-a-size-chart/).
+## Citation
+
+Use GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](./CITATION.cff)) or cite individual DOIs directly.

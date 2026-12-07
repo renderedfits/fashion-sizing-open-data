@@ -1,0 +1,379 @@
+{
+  "id": "copilot-citations-cited-pages-2026",
+  "title": "Microsoft Copilot citations of a fashion ecommerce website: cited pages (2026)",
+  "description": "Grounding queries, Bing intent labels, citation counts, citation share and cited pages for renderedfits.com, exported from Bing Webmaster Tools AI Performance for 18 August to 17 November 2026, with cited pages for 18 May to 18 August 2026.",
+  "publisher": "Rendered Fits",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+  "date": "2026-05-18/2026-11-17",
+  "doi": "",
+  "citation": "Rendered Fits (2026). What Microsoft Copilot cites in fashion ecommerce. https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+  "mirrors": [],
+  "columns": [
+    "page",
+    "citations_18aug_17nov_2026",
+    "citations_18may_18aug_2026",
+    "source_url",
+    "date"
+  ],
+  "rows": [
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-fitting-room-technology",
+      "citations_18aug_17nov_2026": 456,
+      "citations_18may_18aug_2026": 171,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/fashion-returns-index-2026/",
+      "citations_18aug_17nov_2026": 338,
+      "citations_18may_18aug_2026": 106,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/brands-using-virtual-try-on/",
+      "citations_18aug_17nov_2026": 252,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/generative-engine-optimisation-fashion-2026/",
+      "citations_18aug_17nov_2026": 208,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/virtual-try-on-returns-benchmark-2026/",
+      "citations_18aug_17nov_2026": 132,
+      "citations_18may_18aug_2026": 21,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/e-commerce-customer-confidence",
+      "citations_18aug_17nov_2026": 128,
+      "citations_18may_18aug_2026": 52,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/ai-fashion-try-on-industry-trends-2026/",
+      "citations_18aug_17nov_2026": 105,
+      "citations_18may_18aug_2026": 43,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/virtual-try-on-cost/",
+      "citations_18aug_17nov_2026": 96,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/ai-virtual-try-on-clothing-how-it-works",
+      "citations_18aug_17nov_2026": 72,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/ai-shopping-agents-fashion-statistics-2026/",
+      "citations_18aug_17nov_2026": 67,
+      "citations_18may_18aug_2026": 16,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/virtual-try-on-conversion-statistics-2026/",
+      "citations_18aug_17nov_2026": 65,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/fashion-ecommerce-conversion-rate-benchmarks",
+      "citations_18aug_17nov_2026": 62,
+      "citations_18may_18aug_2026": 14,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/ai-fashion-technology-trends",
+      "citations_18aug_17nov_2026": 60,
+      "citations_18may_18aug_2026": 10,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/clothing-size-converter/",
+      "citations_18aug_17nov_2026": 47,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/shopify-virtual-try-on-comparison-2026/",
+      "citations_18aug_17nov_2026": 41,
+      "citations_18may_18aug_2026": 6,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-faq",
+      "citations_18aug_17nov_2026": 40,
+      "citations_18may_18aug_2026": 6,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/fashion-ecommerce-conversion-rate-2026/",
+      "citations_18aug_17nov_2026": 28,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/size-chart-template/",
+      "citations_18aug_17nov_2026": 23,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/",
+      "citations_18aug_17nov_2026": 23,
+      "citations_18may_18aug_2026": 90,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/best-virtual-try-on-apps-shopify-2026-ranked/",
+      "citations_18aug_17nov_2026": 20,
+      "citations_18may_18aug_2026": 139,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/what-is-rendered-fits/",
+      "citations_18aug_17nov_2026": 16,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/virtual-try-on-for/online-clothing-stores/",
+      "citations_18aug_17nov_2026": 10,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/best-virtual-try-on-apps-for-shopify-fashion-brands-2026/",
+      "citations_18aug_17nov_2026": 9,
+      "citations_18may_18aug_2026": 3,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/size-conversion/uk-to-eu-mens-clothing/",
+      "citations_18aug_17nov_2026": 7,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/size-conversion/italian-to-uk-clothing/",
+      "citations_18aug_17nov_2026": 7,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/ai-try-on-widget-for-shopify/",
+      "citations_18aug_17nov_2026": 7,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-roi-shopify-fashion",
+      "citations_18aug_17nov_2026": 6,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/virtual-try-on-luxury-conversion/",
+      "citations_18aug_17nov_2026": 6,
+      "citations_18may_18aug_2026": 1,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/online-clothing-return-rate-solutions",
+      "citations_18aug_17nov_2026": 6,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/ai-fashion-shopping-statistics-2026/",
+      "citations_18aug_17nov_2026": 5,
+      "citations_18may_18aug_2026": 7,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-vs-size-recommendation",
+      "citations_18aug_17nov_2026": 4,
+      "citations_18may_18aug_2026": 1,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-explained",
+      "citations_18aug_17nov_2026": 4,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/size-conversion/german-to-uk-clothing/",
+      "citations_18aug_17nov_2026": 4,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-increase-conversion-rate-fashion",
+      "citations_18aug_17nov_2026": 3,
+      "citations_18may_18aug_2026": 11,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/alternatives/trydrobe/",
+      "citations_18aug_17nov_2026": 3,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/size-conversion/eu-to-uk-womens-clothing/",
+      "citations_18aug_17nov_2026": 2,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/bracketing/",
+      "citations_18aug_17nov_2026": 2,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-plus-size-fashion",
+      "citations_18aug_17nov_2026": 2,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-activewear-brands/",
+      "citations_18aug_17nov_2026": 1,
+      "citations_18may_18aug_2026": 1,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/size-conversion/",
+      "citations_18aug_17nov_2026": 1,
+      "citations_18may_18aug_2026": "",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/best-virtual-try-on-for-menswear/",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 21,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-shopify-app-comparison",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 19,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/rendered-fits-demo/",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 14,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/best-virtual-try-on-for-luxury-brands/",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 8,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-luxury-fashion-brands",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 6,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-statistics",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 5,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/virtual-try-on-for/denim-brands/",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 3,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/shopify-plus-virtual-try-on/",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 2,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-swimwear-brands",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 1,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/blog/virtual-try-on-bridal-wedding-fashion",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 1,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "page": "https://www.renderedfits.com/agentic-commerce-fashion-pdp-checklist-2026/",
+      "citations_18aug_17nov_2026": "",
+      "citations_18may_18aug_2026": 1,
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    }
+  ]
+}
