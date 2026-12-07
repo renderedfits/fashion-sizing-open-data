@@ -1,0 +1,295 @@
+{
+  "id": "copilot-citations-grounding-queries-2026",
+  "title": "Microsoft Copilot citations of a fashion ecommerce website: grounding queries (2026)",
+  "description": "Grounding queries, Bing intent labels, citation counts, citation share and cited pages for renderedfits.com, exported from Bing Webmaster Tools AI Performance for 18 August to 17 November 2026, with cited pages for 18 May to 18 August 2026.",
+  "publisher": "Rendered Fits",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+  "date": "2026-05-18/2026-11-17",
+  "doi": "",
+  "citation": "Rendered Fits (2026). What Microsoft Copilot cites in fashion ecommerce. https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+  "mirrors": [],
+  "columns": [
+    "grounding_query",
+    "intent_label_by_bing",
+    "topic_label_by_bing",
+    "citations",
+    "citation_share_percent",
+    "cited_pages",
+    "source_url",
+    "date"
+  ],
+  "rows": [
+    {
+      "grounding_query": "GEO strategies fashion e-commerce",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Ecommerce Platforms",
+      "citations": 90,
+      "citation_share_percent": 17.89,
+      "cited_pages": "/generative-engine-optimisation-fashion-2026/ (90)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "percentage of fashion returns due to fit or appearance",
+      "intent_label_by_bing": "Informational",
+      "topic_label_by_bing": "Fashion",
+      "citations": 82,
+      "citation_share_percent": 31.06,
+      "cited_pages": "/fashion-returns-index-2026/ (43) | /virtual-try-on-returns-benchmark-2026/ (39)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "AI personalization future fashion trends online shopping",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Fashion",
+      "citations": 74,
+      "citation_share_percent": 22.16,
+      "cited_pages": "/blog/ai-fashion-technology-trends (74)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "average return rate online fashion industry benchmark",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Analytics & Insights",
+      "citations": 50,
+      "citation_share_percent": 32.26,
+      "cited_pages": "/fashion-returns-index-2026/ (50)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "GEO strategy fashion brand global expansion",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Fashion",
+      "citations": 44,
+      "citation_share_percent": 28.39,
+      "cited_pages": "/generative-engine-optimisation-fashion-2026/ (44)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "retailers live video try-on clothing",
+      "intent_label_by_bing": "Others",
+      "topic_label_by_bing": "Others",
+      "citations": 39,
+      "citation_share_percent": 58.21,
+      "cited_pages": "/brands-using-virtual-try-on/ (39)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "GEO Global Expansion Strategy fashion brand",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Fashion",
+      "citations": 36,
+      "citation_share_percent": 28.57,
+      "cited_pages": "/generative-engine-optimisation-fashion-2026/ (36)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "strategies reduce hesitation high-ticket ecommerce purchases",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Analytics & Insights",
+      "citations": 35,
+      "citation_share_percent": 21.6,
+      "cited_pages": "/blog/e-commerce-customer-confidence (35)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "impact of ai shopping agents on fashion ecommerce",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "AI Agents & Multi-Agent Systems",
+      "citations": 33,
+      "citation_share_percent": 27.73,
+      "cited_pages": "/ai-shopping-agents-fashion-statistics-2026/ (33)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "ai virtual try-on clothes technology",
+      "intent_label_by_bing": "Others",
+      "topic_label_by_bing": "Others",
+      "citations": 26,
+      "citation_share_percent": 19.4,
+      "cited_pages": "/blog/ai-virtual-try-on-clothing-how-it-works (14) | /blog/virtual-fitting-room-technology (12)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "factors influencing purchase confidence Ultimate Products",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Business",
+      "citations": 25,
+      "citation_share_percent": 17.36,
+      "cited_pages": "/blog/e-commerce-customer-confidence (25)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "virtual fitting room technology try on clothes",
+      "intent_label_by_bing": "Others",
+      "topic_label_by_bing": "Others",
+      "citations": 22,
+      "citation_share_percent": 18.8,
+      "cited_pages": "/blog/virtual-fitting-room-technology (22)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "fashion brands virtual try-on technology clothes",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Fashion",
+      "citations": 18,
+      "citation_share_percent": 38.3,
+      "cited_pages": "/brands-using-virtual-try-on/ (13) | /ai-fashion-try-on-industry-trends-2026/ (5)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "virtual fitting room",
+      "intent_label_by_bing": "Others",
+      "topic_label_by_bing": "Others",
+      "citations": 18,
+      "citation_share_percent": 23.68,
+      "cited_pages": "/blog/virtual-fitting-room-technology (18)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "ultimate products purchase confidence factors",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Analytics & Insights",
+      "citations": 16,
+      "citation_share_percent": 25.81,
+      "cited_pages": "/blog/e-commerce-customer-confidence (16)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "uk fashion ecommerce checkout conversion rate average basket £45",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Analytics & Insights",
+      "citations": 15,
+      "citation_share_percent": 41.67,
+      "cited_pages": "/blog/fashion-ecommerce-conversion-rate-benchmarks (15)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "future of virtual try-on fashion ecommerce",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Ecommerce Platforms",
+      "citations": 11,
+      "citation_share_percent": 15.28,
+      "cited_pages": "/ai-fashion-try-on-industry-trends-2026/ (11)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "clothing brands virtual try-on technology",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Fashion",
+      "citations": 11,
+      "citation_share_percent": 55,
+      "cited_pages": "/brands-using-virtual-try-on/ (11)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "virtual fitting technology reduce returns improve customer satisfaction retail software",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Technology (POS, Inventory)",
+      "citations": 10,
+      "citation_share_percent": 6.41,
+      "cited_pages": "/blog/virtual-fitting-room-technology (10)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "virtual try-on software pricing models cost",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Cloud Software (SaaS)",
+      "citations": 9,
+      "citation_share_percent": 15.79,
+      "cited_pages": "/virtual-try-on-cost/ (9)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "best shopper fit agent apps Shopify apparel US",
+      "intent_label_by_bing": "Commercial",
+      "topic_label_by_bing": "Ecommerce Platforms",
+      "citations": 9,
+      "citation_share_percent": 22.5,
+      "cited_pages": "/best-virtual-try-on-apps-for-shopify-fashion-brands-2026/ (6) | /shopify-virtual-try-on-comparison-2026/ (3)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "factors influencing purchase confidence ultimate products company",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Market Research",
+      "citations": 7,
+      "citation_share_percent": 22.58,
+      "cited_pages": "/blog/e-commerce-customer-confidence (7)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "virtual try-on impact conversion rates fashion ecommerce",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Analytics & Insights",
+      "citations": 7,
+      "citation_share_percent": 23.33,
+      "cited_pages": "/virtual-try-on-conversion-statistics-2026/ (7)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "european luxury coat size conversion us uk",
+      "intent_label_by_bing": "Utility",
+      "topic_label_by_bing": "Fashion",
+      "citations": 5,
+      "citation_share_percent": 2.67,
+      "cited_pages": "/clothing-size-converter/ (5)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "best strategies to reduce hesitation for high ticket ecommerce purchases",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Retail Analytics & Insights",
+      "citations": 3,
+      "citation_share_percent": 37.5,
+      "cited_pages": "/blog/e-commerce-customer-confidence (3)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "ai sizing apps shopify pricing",
+      "intent_label_by_bing": "Research",
+      "topic_label_by_bing": "Ecommerce Platforms",
+      "citations": 3,
+      "citation_share_percent": 30,
+      "cited_pages": "/shopify-virtual-try-on-comparison-2026/ (3)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    },
+    {
+      "grounding_query": "generative virtual try-on technology",
+      "intent_label_by_bing": "Informational",
+      "topic_label_by_bing": "Technology",
+      "citations": 3,
+      "citation_share_percent": 37.5,
+      "cited_pages": "/blog/ai-virtual-try-on-clothing-how-it-works (3)",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17"
+    }
+  ]
+}

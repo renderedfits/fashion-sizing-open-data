@@ -1,31 +1,126 @@
 cff-version: 1.2.0
-title: "Fashion sizing open data (Rendered Fits)"
-message: "If you use these data, please cite the dataset you used by its DOI (see README)."
+message: >-
+  If you use these open fashion sizing datasets, please cite the dataset you used
+  and credit "Rendered Fits" with a link to its source page on renderedfits.com,
+  the date and the sample.
 type: dataset
+title: "Rendered Fits Open Fashion Sizing Datasets (2026)"
+abstract: >-
+  CC BY 4.0 open datasets published by Rendered Fits Ltd covering Shopify fashion
+  size-chart audits, product-description sizing coverage by category, AI shopping
+  assistant sizing availability, AI crawler access across Shopify fashion stores,
+  UK women's size measurement spreads, Copilot AI citations, storefront outfit
+  suggestions, and GPU anthropometric split-size simulations.
 authors:
-  - name: "Rendered Fits"
+  - name: "Rendered Fits Ltd"
     website: "https://www.renderedfits.com/"
 license: CC-BY-4.0
 url: "https://www.renderedfits.com/open-data/"
-repository-code: "https://github.com/renderedfits/fashion-sizing-open-data"
+repository: "https://github.com/renderedfits/fashion-sizing-open-data"
 keywords:
-  - fashion ecommerce
-  - clothing sizes
-  - size chart
-  - Shopify
-  - online returns
+  - fashion
   - sizing
-date-released: 2026-11-13
+  - size-charts
+  - shopify
+  - ai-shopping-assistants
+  - open-data
+  - anthropometrics
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24165866
-    description: "Shopify Size Chart Report 2026"
+    description: "Shopify Size Chart Report 2026 (aggregate results)"
   - type: doi
     value: 10.5281/zenodo.24165871
-    description: "Sizing information in Shopify fashion product descriptions, by category (October 2026)"
+    description: "Sizing information in Shopify fashion product descriptions, by category"
   - type: doi
     value: 10.5281/zenodo.24165873
-    description: "AI Sizing Study 2026 (anonymised)"
+    description: "AI sizing study 2026 (anonymised, one row per store)"
+  - type: doi
+    value: 10.5281/zenodo.24465003
+    description: "AI crawler access: 1,629 Shopify fashion stores (anonymised store IDs)"
   - type: doi
     value: 10.5281/zenodo.24165875
-    description: "UK women's size 12 body measurements across 26 retailer size charts (November 2026)"
+    description: "UK women's sizes: calculated body measurement ranges and middle values across retailers' size charts"
+references:
+  - type: dataset
+    title: "Shopify Size Chart Report 2026 (aggregate results)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    doi: 10.5281/zenodo.24165866
+    url: "https://www.renderedfits.com/size-chart-report-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Sizing information in Shopify fashion product descriptions, by category"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    doi: 10.5281/zenodo.24165871
+    url: "https://www.renderedfits.com/virtual-try-on-for/#data"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "AI sizing study 2026 (anonymised, one row per store)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    doi: 10.5281/zenodo.24165873
+    url: "https://www.renderedfits.com/ai-sizing-study-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "AI crawler access: 1,629 Shopify fashion stores (anonymised store IDs)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    doi: 10.5281/zenodo.24465003
+    url: "https://www.renderedfits.com/ai-crawler-access-fashion-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "UK women's sizes: calculated body measurement ranges and middle values across retailers' size charts"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    doi: 10.5281/zenodo.24165875
+    url: "https://www.renderedfits.com/uk-size-12-measurements/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Microsoft Copilot citations of a fashion ecommerce website: grounding queries (2026)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/copilot-citations-fashion-study-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Microsoft Copilot citations of a fashion ecommerce website: cited pages (2026)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/copilot-citations-fashion-study-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Outfit suggestions on the product pages of 188 Shopify fashion stores (November 2026, anonymised)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/outfit-suggestions-study-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Anthropometric Fit Simulation 2026: cross-brand-fit-failure-matrix"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Anthropometric Fit Simulation 2026: dimensionality-entropy-curve"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Anthropometric Fit Simulation 2026: split-size-conflict-atlas"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/"
+    license: CC-BY-4.0

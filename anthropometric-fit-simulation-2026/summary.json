@@ -1,0 +1,617 @@
+{
+  "schema_version": "1.0.0",
+  "study_title": "Anthropometric & Sizing Physics Simulation 2026: 10,000,000-Shopper Monte Carlo Analysis Across 59 UK & US Fashion Retailers",
+  "publisher": "Rendered Fits Ltd",
+  "canonical_url": "https://www.renderedfits.com/anthropometric-fit-simulation-2026/",
+  "dataset_base_url": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026",
+  "colab_notebook_url": "https://www.renderedfits.com/open-data/notebooks/anthropometric-sizing-simulation-10m.ipynb",
+  "published": "2026-12-04",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "study_type": "computational_monte_carlo_simulation",
+  "transparency_notice": "Computational Monte Carlo simulation of adult female body profiles sampled from public-domain anthropometric reference parameters (US CDC NHANES 2015-2018, US Army ANSUR II 2012, UK SizeUK/ONS) and evaluated against 59 real, verified UK and US retailer published size charts. Measures geometric size-chart conflict and fit discrepancy in centimetres; makes no guarantee of merchant return rates or conversion lift.",
+  "simulation_meta": {
+    "n_simulated": 10000000,
+    "seed": 20261204,
+    "backend": "torch",
+    "device": "mps (Apple Silicon Metal GPU)",
+    "elapsed_seconds": 42.4,
+    "accurate_fit_tolerance_cm": 3.0,
+    "garment_ease_offset_sd_cm": 2.2,
+    "fabric_stretch_archetypes_cm": [
+      {
+        "archetype": "Structured woven",
+        "allowance_cm": 0.5,
+        "weight": 0.25
+      },
+      {
+        "archetype": "Semi-fitted woven",
+        "allowance_cm": 1.5,
+        "weight": 0.35
+      },
+      {
+        "archetype": "Light-stretch knit or denim",
+        "allowance_cm": 3.0,
+        "weight": 0.25
+      },
+      {
+        "archetype": "High-stretch activewear",
+        "allowance_cm": 5.0,
+        "weight": 0.15
+      }
+    ]
+  },
+  "anthropometric_sources": [
+    {
+      "name": "US CDC NCHS NHANES 2015-2018 (Fryar et al., 2021)",
+      "citation": "Fryar CD, Carroll MD, Gu Q, Afful J, Ogden CL. Anthropometric Reference Data for Children and Adults: United States, 2015-2018. Vital and Health Statistics, Series 3, No. 46. Hyattsville, MD: National Center for Health Statistics. 2021.",
+      "url": "https://www.cdc.gov/nchs/data/series/sr_03/sr03-046-508.pdf",
+      "role": "US adult female (20+) stature, mass, and civilian waist marginal calibration"
+    },
+    {
+      "name": "US Army ANSUR II (2012; Gordon et al., 2014)",
+      "citation": "Gordon CC, Blackwell CL, Bradtmiller B, Parham JL, Barrientos P, Paquette SP, Corner BD, Carson JM, Venezia JC, Rockwell BM, Mucher M, Kristensen S. 2012 Anthropometric Survey of U.S. Army Personnel: Methods and Summary Statistics. Technical Report NATICK/TR-15/007. 2014.",
+      "url": "https://www.openlab.psu.edu/ansur2/",
+      "role": "Joint 5-variable female stature-weight-bust-waist-hip correlation structure and direct sensitivity cohort (N = 1,986)"
+    },
+    {
+      "name": "UK SizeUK National Sizing Survey & ONS / Health Survey for England",
+      "citation": "Bougourd J, Treleaven P. UK National Sizing Survey — SizeUK. International Conference on 3D Body Scanning Technologies, 2010; UK ONS / Health Survey for England adult female anthropometric reference.",
+      "url": "https://www.sizeuk.org/",
+      "role": "UK civilian adult female apparel landmark calibration (full bust, natural waist, full hip)"
+    }
+  ],
+  "retailer_chart_sources": {
+    "total_retailers": 59,
+    "uk_retailers": 40,
+    "us_retailers": 19,
+    "three_dim_retailers": 58,
+    "two_dim_retailers": [
+      "COS"
+    ],
+    "uk_charts_read": "2026-11-12",
+    "intl_charts_read": "2026-11-25"
+  },
+  "primary_cohort_parameters": {
+    "id": "uk_us_civilian_womenswear_2026",
+    "label": "UK/US Adult Women Civilian Apparel Reference (NHANES 2015-2018 + SizeUK/ONS + ANSUR II correlations)",
+    "variables": [
+      "height_cm",
+      "weight_kg",
+      "bust_cm",
+      "waist_cm",
+      "hip_cm"
+    ],
+    "means": [
+      162.5,
+      72.1,
+      96.4,
+      80.2,
+      103.8
+    ],
+    "sds": [
+      6.7,
+      15.8,
+      10.6,
+      11.4,
+      10.2
+    ],
+    "corr": [
+      [
+        1.0,
+        0.34,
+        0.14,
+        0.11,
+        0.22
+      ],
+      [
+        0.34,
+        1.0,
+        0.84,
+        0.85,
+        0.88
+      ],
+      [
+        0.14,
+        0.84,
+        1.0,
+        0.82,
+        0.76
+      ],
+      [
+        0.11,
+        0.85,
+        0.82,
+        1.0,
+        0.79
+      ],
+      [
+        0.22,
+        0.88,
+        0.76,
+        0.79,
+        1.0
+      ]
+    ]
+  },
+  "cohort_realised_moments": {
+    "height_cm": {
+      "mean": 162.5,
+      "sd": 6.7
+    },
+    "weight_kg": {
+      "mean": 72.1,
+      "sd": 15.79
+    },
+    "bust_cm": {
+      "mean": 96.4,
+      "sd": 10.6
+    },
+    "waist_cm": {
+      "mean": 80.2,
+      "sd": 11.4
+    },
+    "hip_cm": {
+      "mean": 103.8,
+      "sd": 10.2
+    }
+  },
+  "sensitivity_ansur_ii": {
+    "cohort": "us_army_ansur_ii_female_2012",
+    "n_simulated": 2000000,
+    "elapsed_seconds": 1.0,
+    "mean_any_split_pct_3d": 89.52,
+    "mean_split_1_size_pct_3d": 41.26,
+    "mean_split_2plus_pct_3d": 48.26,
+    "median_any_split_pct_3d": 89.01,
+    "top_brand": "Free People",
+    "top_brand_any_split_pct": 96.13,
+    "lowest_brand": "Nike",
+    "lowest_brand_any_split_pct": 74.82
+  },
+  "headline_findings": {
+    "n_simulated_profiles": 10000000,
+    "brands_evaluated": 59,
+    "three_measurement_brands": 58,
+    "mean_split_size_conflict_pct_58_brands": 91.31,
+    "median_split_size_conflict_pct_58_brands": 90.85,
+    "mean_split_1_size_pct_58_brands": 36.13,
+    "mean_split_2plus_pct_58_brands": 55.18,
+    "min_split_size_conflict_brand": {
+      "brand": "Nike",
+      "pct": 81.67
+    },
+    "max_split_size_conflict_brand": {
+      "brand": "Free People",
+      "pct": 96.24
+    },
+    "directed_brand_pairs_evaluated": 3422,
+    "mean_cross_brand_gt_4cm_pct": 52.6,
+    "median_cross_brand_gt_4cm_pct": 56.47,
+    "mean_cross_brand_gt_6cm_pct": 24.39,
+    "uk_to_uk_mean_gt_4cm_pct": 43.64,
+    "us_to_us_mean_gt_4cm_pct": 42.1,
+    "cross_atlantic_mean_gt_4cm_pct": 64.17,
+    "pairs_exceeding_50pct_gt_4cm": 2038,
+    "hw_only_mae_cm": 3.338,
+    "one_m_waist_mae_cm": 3.101,
+    "three_m_bwh_mae_cm": 2.546,
+    "three_m_ease_mae_cm": 2.423,
+    "hw_only_var_cm2": 22.916,
+    "one_m_waist_var_cm2": 22.214,
+    "three_m_bwh_var_cm2": 14.1,
+    "three_m_ease_var_cm2": 12.674,
+    "entropy_mae_reduction_hw_to_3m_pct": 23.74,
+    "entropy_mae_reduction_hw_to_3m_ease_pct": 27.41,
+    "entropy_mse_reduction_hw_to_3m_ease_pct": 44.87,
+    "entropy_var_reduction_hw_to_3m_pct": 38.47,
+    "entropy_var_reduction_hw_to_3m_ease_pct": 44.69,
+    "hw_only_entropy_bits": 1.91,
+    "three_m_bwh_entropy_bits": 1.061
+  },
+  "top_5_split_size_conflict_brands": [
+    {
+      "rank": 1,
+      "brand_id": "free-people",
+      "brand_name": "Free People",
+      "region": "US",
+      "any_split_pct": 96.24,
+      "split_1_size_pct": 18.91,
+      "split_2plus_sizes_pct": 77.33,
+      "dominant_conflict_pair": "Bust vs Hip",
+      "mean_grade_step_cm": 2.83
+    },
+    {
+      "rank": 2,
+      "brand_id": "anthropologie",
+      "brand_name": "Anthropologie",
+      "region": "US",
+      "any_split_pct": 95.73,
+      "split_1_size_pct": 20.87,
+      "split_2plus_sizes_pct": 74.86,
+      "dominant_conflict_pair": "Bust vs Hip",
+      "mean_grade_step_cm": 3.0
+    },
+    {
+      "rank": 3,
+      "brand_id": "club-monaco",
+      "brand_name": "Club Monaco",
+      "region": "US",
+      "any_split_pct": 95.71,
+      "split_1_size_pct": 21.52,
+      "split_2plus_sizes_pct": 74.19,
+      "dominant_conflict_pair": "Waist vs Hip",
+      "mean_grade_step_cm": 2.93
+    },
+    {
+      "rank": 4,
+      "brand_id": "jcrew",
+      "brand_name": "J.Crew",
+      "region": "US",
+      "any_split_pct": 95.65,
+      "split_1_size_pct": 21.71,
+      "split_2plus_sizes_pct": 73.95,
+      "dominant_conflict_pair": "Bust vs Hip",
+      "mean_grade_step_cm": 3.35
+    },
+    {
+      "rank": 5,
+      "brand_id": "ann-taylor",
+      "brand_name": "Ann Taylor",
+      "region": "US",
+      "any_split_pct": 95.5,
+      "split_1_size_pct": 21.86,
+      "split_2plus_sizes_pct": 73.64,
+      "dominant_conflict_pair": "Bust vs Hip",
+      "mean_grade_step_cm": 3.28
+    }
+  ],
+  "lowest_5_split_size_conflict_brands": [
+    {
+      "rank": 58,
+      "brand_id": "nike",
+      "brand_name": "Nike",
+      "region": "US",
+      "any_split_pct": 81.67,
+      "split_1_size_pct": 56.57,
+      "split_2plus_sizes_pct": 25.1,
+      "mean_grade_step_cm": 7.5
+    },
+    {
+      "rank": 57,
+      "brand_id": "skims",
+      "brand_name": "SKIMS",
+      "region": "US",
+      "any_split_pct": 84.67,
+      "split_1_size_pct": 52.89,
+      "split_2plus_sizes_pct": 31.77,
+      "mean_grade_step_cm": 7.25
+    },
+    {
+      "rank": 56,
+      "brand_id": "uniqlo",
+      "brand_name": "Uniqlo",
+      "region": "UK",
+      "any_split_pct": 86.29,
+      "split_1_size_pct": 49.47,
+      "split_2plus_sizes_pct": 36.82,
+      "mean_grade_step_cm": 5.4
+    },
+    {
+      "rank": 55,
+      "brand_id": "sugarhill-brighton",
+      "brand_name": "Sugarhill Brighton",
+      "region": "UK",
+      "any_split_pct": 86.97,
+      "split_1_size_pct": 48.16,
+      "split_2plus_sizes_pct": 38.81,
+      "mean_grade_step_cm": 6.43
+    },
+    {
+      "rank": 54,
+      "brand_id": "albaray",
+      "brand_name": "Albaray",
+      "region": "UK",
+      "any_split_pct": 88.1,
+      "split_1_size_pct": 45.51,
+      "split_2plus_sizes_pct": 42.59,
+      "mean_grade_step_cm": 5.4
+    }
+  ],
+  "top_10_cross_brand_failure_pairs": [
+    {
+      "from_brand_id": "rixo",
+      "from_brand_name": "Rixo",
+      "from_region": "UK",
+      "to_brand_id": "lululemon",
+      "to_brand_name": "Lululemon",
+      "to_region": "US",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 964838,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 99.61,
+      "mean_max_discrepancy_cm": 8.9,
+      "mean_chart_shift_cm": 9.32,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "lululemon",
+      "from_brand_name": "Lululemon",
+      "from_region": "US",
+      "to_brand_id": "rixo",
+      "to_brand_name": "Rixo",
+      "to_region": "UK",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 1424251,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 99.58,
+      "mean_max_discrepancy_cm": 9.23,
+      "mean_chart_shift_cm": 9.17,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "rixo",
+      "from_brand_name": "Rixo",
+      "from_region": "UK",
+      "to_brand_id": "bonmarche",
+      "to_brand_name": "Bonmarché",
+      "to_region": "UK",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 844759,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 98.03,
+      "mean_max_discrepancy_cm": 8.5,
+      "mean_chart_shift_cm": 8.92,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "bonmarche",
+      "from_brand_name": "Bonmarché",
+      "from_region": "UK",
+      "to_brand_id": "rixo",
+      "to_brand_name": "Rixo",
+      "to_region": "UK",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 1339507,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 97.98,
+      "mean_max_discrepancy_cm": 8.79,
+      "mean_chart_shift_cm": 8.85,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "boden",
+      "from_brand_name": "Boden",
+      "from_region": "UK",
+      "to_brand_id": "rixo",
+      "to_brand_name": "Rixo",
+      "to_region": "UK",
+      "shared_nominal_sizes": 9,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 1451398,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 96.11,
+      "mean_max_discrepancy_cm": 10.28,
+      "mean_chart_shift_cm": 10.43,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "gymshark",
+      "from_brand_name": "Gymshark",
+      "from_region": "UK",
+      "to_brand_id": "new-look",
+      "to_brand_name": "New Look",
+      "to_region": "UK",
+      "shared_nominal_sizes": 7,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 1115242,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 95.18,
+      "mean_max_discrepancy_cm": 8.96,
+      "mean_chart_shift_cm": 9.16,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "rixo",
+      "from_brand_name": "Rixo",
+      "from_region": "UK",
+      "to_brand_id": "boden",
+      "to_brand_name": "Boden",
+      "to_region": "UK",
+      "shared_nominal_sizes": 9,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 964486,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 92.11,
+      "mean_max_discrepancy_cm": 9.4,
+      "mean_chart_shift_cm": 9.84,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "marks-and-spencer",
+      "from_brand_name": "Marks & Spencer",
+      "from_region": "UK",
+      "to_brand_id": "rixo",
+      "to_brand_name": "Rixo",
+      "to_region": "UK",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 1440310,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 86.0,
+      "mean_max_discrepancy_cm": 8.16,
+      "mean_chart_shift_cm": 8.13,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "rixo",
+      "from_brand_name": "Rixo",
+      "from_region": "UK",
+      "to_brand_id": "marks-and-spencer",
+      "to_brand_name": "Marks & Spencer",
+      "to_region": "UK",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 964838,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 81.08,
+      "mean_max_discrepancy_cm": 7.77,
+      "mean_chart_shift_cm": 8.2,
+      "dominant_failure_dimension": "hip"
+    },
+    {
+      "from_brand_id": "white-stuff",
+      "from_brand_name": "White Stuff",
+      "from_region": "UK",
+      "to_brand_id": "rixo",
+      "to_brand_name": "Rixo",
+      "to_region": "UK",
+      "shared_nominal_sizes": 10,
+      "dimensions_compared": 3,
+      "evaluated_shoppers": 1383409,
+      "prob_discrepancy_gt_4cm_pct": 100.0,
+      "prob_discrepancy_gt_6cm_pct": 71.54,
+      "mean_max_discrepancy_cm": 7.28,
+      "mean_chart_shift_cm": 7.14,
+      "dominant_failure_dimension": "hip"
+    }
+  ],
+  "dimensionality_entropy_curve": [
+    {
+      "stage_order": 0,
+      "stage_id": "no_measurements_mode",
+      "stage_label": "No measurements (generic UK 12 / Medium guess)",
+      "input_dimensions": 0,
+      "evaluated_shopper_garments": 8216045,
+      "mean_abs_fit_error_cm": 6.008,
+      "mean_worst_dim_error_cm": 9.533,
+      "rms_fit_error_cm": 8.161,
+      "mean_squared_error_cm2": 66.598,
+      "fit_error_variance_cm2": 66.596,
+      "mae_reduction_vs_height_weight_pct": -79.97,
+      "mse_reduction_vs_height_weight_pct": -189.68,
+      "variance_reduction_vs_height_weight_pct": -190.61,
+      "size_error_shannon_entropy_bits": 2.864,
+      "residual_error_entropy_bits": 4.357,
+      "prob_error_gt_4cm_pct": 84.83,
+      "prob_error_gt_6cm_pct": 71.11,
+      "optimal_size_hit_rate_pct": 22.41
+    },
+    {
+      "stage_order": 1,
+      "stage_id": "height_weight_only",
+      "stage_label": "Height + Weight only (2 indirect proxies)",
+      "input_dimensions": 2,
+      "evaluated_shopper_garments": 8216045,
+      "mean_abs_fit_error_cm": 3.338,
+      "mean_worst_dim_error_cm": 6.156,
+      "rms_fit_error_cm": 4.795,
+      "mean_squared_error_cm2": 22.99,
+      "fit_error_variance_cm2": 22.916,
+      "mae_reduction_vs_height_weight_pct": 0.0,
+      "mse_reduction_vs_height_weight_pct": 0.0,
+      "variance_reduction_vs_height_weight_pct": 0.0,
+      "size_error_shannon_entropy_bits": 1.91,
+      "residual_error_entropy_bits": 3.8,
+      "prob_error_gt_4cm_pct": 69.74,
+      "prob_error_gt_6cm_pct": 47.47,
+      "optimal_size_hit_rate_pct": 45.65
+    },
+    {
+      "stage_order": 2,
+      "stage_id": "one_measurement_waist",
+      "stage_label": "1 direct body measurement (Natural Waist)",
+      "input_dimensions": 1,
+      "evaluated_shopper_garments": 8216045,
+      "mean_abs_fit_error_cm": 3.101,
+      "mean_worst_dim_error_cm": 6.054,
+      "rms_fit_error_cm": 4.721,
+      "mean_squared_error_cm2": 22.284,
+      "fit_error_variance_cm2": 22.214,
+      "mae_reduction_vs_height_weight_pct": 7.1,
+      "mse_reduction_vs_height_weight_pct": 3.07,
+      "variance_reduction_vs_height_weight_pct": 3.06,
+      "size_error_shannon_entropy_bits": 1.847,
+      "residual_error_entropy_bits": 3.865,
+      "prob_error_gt_4cm_pct": 65.77,
+      "prob_error_gt_6cm_pct": 44.77,
+      "optimal_size_hit_rate_pct": 46.97
+    },
+    {
+      "stage_order": 3,
+      "stage_id": "three_measurements_bwh",
+      "stage_label": "3 direct body measurements (Bust + Waist + Hip)",
+      "input_dimensions": 3,
+      "evaluated_shopper_garments": 8216045,
+      "mean_abs_fit_error_cm": 2.546,
+      "mean_worst_dim_error_cm": 4.752,
+      "rms_fit_error_cm": 3.768,
+      "mean_squared_error_cm2": 14.198,
+      "fit_error_variance_cm2": 14.1,
+      "mae_reduction_vs_height_weight_pct": 23.74,
+      "mse_reduction_vs_height_weight_pct": 38.24,
+      "variance_reduction_vs_height_weight_pct": 38.47,
+      "size_error_shannon_entropy_bits": 1.061,
+      "residual_error_entropy_bits": 3.489,
+      "prob_error_gt_4cm_pct": 55.76,
+      "prob_error_gt_6cm_pct": 30.96,
+      "optimal_size_hit_rate_pct": 74.28
+    },
+    {
+      "stage_order": 4,
+      "stage_id": "three_measurements_plus_garment_ease_stretch",
+      "stage_label": "3 measurements + garment ease & fabric stretch",
+      "input_dimensions": 5,
+      "evaluated_shopper_garments": 8216045,
+      "mean_abs_fit_error_cm": 2.423,
+      "mean_worst_dim_error_cm": 4.285,
+      "rms_fit_error_cm": 3.56,
+      "mean_squared_error_cm2": 12.674,
+      "fit_error_variance_cm2": 12.674,
+      "mae_reduction_vs_height_weight_pct": 27.41,
+      "mse_reduction_vs_height_weight_pct": 44.87,
+      "variance_reduction_vs_height_weight_pct": 44.69,
+      "size_error_shannon_entropy_bits": 0.0,
+      "residual_error_entropy_bits": 3.383,
+      "prob_error_gt_4cm_pct": 49.38,
+      "prob_error_gt_6cm_pct": 25.21,
+      "optimal_size_hit_rate_pct": 100.0
+    }
+  ],
+  "single_dimension_diagnostics": {
+    "waist_only_mae_cm": 3.101,
+    "bust_only_mae_cm": 3.218,
+    "hip_only_mae_cm": 3.331,
+    "log_space_body_entropy_bits": {
+      "unconditional_bwh_3d": -4.809,
+      "given_height_weight_3d": -6.364,
+      "unobserved_bust_hip_given_waist_2d": -4.034
+    }
+  },
+  "files": {
+    "summary_json": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/summary.json",
+    "split_size_atlas_json": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/split-size-conflict-atlas.json",
+    "split_size_atlas_csv": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/split-size-conflict-atlas.csv",
+    "split_size_atlas_parquet": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/split-size-conflict-atlas.parquet",
+    "cross_brand_matrix_json": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/cross-brand-fit-failure-matrix.json",
+    "cross_brand_matrix_csv": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/cross-brand-fit-failure-matrix.csv",
+    "cross_brand_matrix_parquet": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/cross-brand-fit-failure-matrix.parquet",
+    "dimensionality_entropy_json": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/dimensionality-entropy-curve.json",
+    "dimensionality_entropy_csv": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/dimensionality-entropy-curve.csv",
+    "dimensionality_entropy_parquet": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/dimensionality-entropy-curve.parquet",
+    "methodology_md": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/methodology.md",
+    "citation_cff": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/CITATION.cff",
+    "colab_notebook": "https://www.renderedfits.com/open-data/notebooks/anthropometric-sizing-simulation-10m.ipynb",
+    "charts": [
+      "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/split-size-conflict-top20.svg",
+      "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/split-size-conflict-top20.png",
+      "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/cross-brand-failure-heatmap.svg",
+      "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/cross-brand-failure-heatmap.png",
+      "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/dimensionality-entropy-curve.svg",
+      "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/dimensionality-entropy-curve.png"
+    ]
+  }
+}

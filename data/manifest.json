@@ -1,0 +1,157 @@
+{
+  "name": "Rendered Fits Open Fashion Sizing Datasets (2026)",
+  "publisher": "Rendered Fits Ltd",
+  "licence": "CC BY 4.0 for data; MIT for code",
+  "catalog": "https://www.renderedfits.com/open-data/",
+  "mcp_endpoints": [
+    "https://mcp.renderedfits.com/mcp",
+    "https://www.renderedfits.com/mcp"
+  ],
+  "includes_track1_simulation": true,
+  "tables": [
+    {
+      "id": "size-chart-report-2026",
+      "title": "Shopify Size Chart Report 2026 (aggregate results)",
+      "rows": 15,
+      "csv": "data/size-chart-report-2026.csv",
+      "json": "data/size-chart-report-2026.json",
+      "parquet": "data/size-chart-report-2026.parquet",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/",
+      "date": "2026-09-24",
+      "doi": "https://doi.org/10.5281/zenodo.24165866",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "sizing-by-category-2026",
+      "title": "Sizing information in Shopify fashion product descriptions, by category",
+      "rows": 11,
+      "csv": "data/sizing-by-category-2026.csv",
+      "json": "data/sizing-by-category-2026.json",
+      "parquet": "data/sizing-by-category-2026.parquet",
+      "source_url": "https://www.renderedfits.com/virtual-try-on-for/#data",
+      "date": "2026-10-21",
+      "doi": "https://doi.org/10.5281/zenodo.24165871",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "ai-sizing-study-2026",
+      "title": "AI sizing study 2026 (anonymised, one row per store)",
+      "rows": 1383,
+      "csv": "data/ai-sizing-study-2026.csv",
+      "json": "data/ai-sizing-study-2026.json",
+      "parquet": "data/ai-sizing-study-2026.parquet",
+      "source_url": "https://www.renderedfits.com/ai-sizing-study-2026/",
+      "date": "2026-10-21/2026-10-22",
+      "doi": "https://doi.org/10.5281/zenodo.24165873",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "ai-crawler-access-shopify-fashion-2026",
+      "title": "AI crawler access: 1,629 Shopify fashion stores (anonymised store IDs)",
+      "rows": 1629,
+      "csv": "data/ai-crawler-access-shopify-fashion-2026.csv",
+      "json": "data/ai-crawler-access-shopify-fashion-2026.json",
+      "parquet": "data/ai-crawler-access-shopify-fashion-2026.parquet",
+      "source_url": "https://www.renderedfits.com/ai-crawler-access-fashion-2026/",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24465003",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "uk-size-12-ranges-2026",
+      "title": "UK women's sizes: calculated body measurement ranges and middle values across retailers' size charts",
+      "rows": 6,
+      "csv": "data/uk-size-12-ranges-2026.csv",
+      "json": "data/uk-size-12-ranges-2026.json",
+      "parquet": "data/uk-size-12-ranges-2026.parquet",
+      "source_url": "https://www.renderedfits.com/uk-size-12-measurements/",
+      "date": "2026-11-12",
+      "doi": "https://doi.org/10.5281/zenodo.24165875",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "statistics",
+      "title": "Rendered Fits original sizing statistics",
+      "rows": 24,
+      "csv": "data/statistics.csv",
+      "json": "data/statistics.json",
+      "parquet": "data/statistics.parquet",
+      "source_url": "https://www.renderedfits.com/open-data/statistics.json",
+      "date": "2026-11-25",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "copilot-citations-grounding-queries-2026",
+      "title": "Microsoft Copilot citations of a fashion ecommerce website: grounding queries (2026)",
+      "rows": 27,
+      "csv": "data/copilot-citations-grounding-queries-2026.csv",
+      "json": "data/copilot-citations-grounding-queries-2026.json",
+      "parquet": "data/copilot-citations-grounding-queries-2026.parquet",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "copilot-citations-cited-pages-2026",
+      "title": "Microsoft Copilot citations of a fashion ecommerce website: cited pages (2026)",
+      "rows": 51,
+      "csv": "data/copilot-citations-cited-pages-2026.csv",
+      "json": "data/copilot-citations-cited-pages-2026.json",
+      "parquet": "data/copilot-citations-cited-pages-2026.parquet",
+      "source_url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+      "date": "2026-05-18/2026-11-17",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "outfit-suggestions-2026",
+      "title": "Outfit suggestions on the product pages of 188 Shopify fashion stores (November 2026, anonymised)",
+      "rows": 188,
+      "csv": "data/outfit-suggestions-2026.csv",
+      "json": "data/outfit-suggestions-2026.json",
+      "parquet": "data/outfit-suggestions-2026.parquet",
+      "source_url": "https://www.renderedfits.com/outfit-suggestions-study-2026/",
+      "date": "2026-11-25",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "anthropometric-sim-cross-brand-fit-failure-matrix",
+      "title": "Anthropometric Fit Simulation 2026: cross-brand-fit-failure-matrix",
+      "rows": 3422,
+      "csv": "data/anthropometric-sim-cross-brand-fit-failure-matrix.csv",
+      "json": "data/anthropometric-sim-cross-brand-fit-failure-matrix.json",
+      "parquet": "data/anthropometric-sim-cross-brand-fit-failure-matrix.parquet",
+      "source_url": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/",
+      "date": "2026-12-04",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "anthropometric-sim-dimensionality-entropy-curve",
+      "title": "Anthropometric Fit Simulation 2026: dimensionality-entropy-curve",
+      "rows": 5,
+      "csv": "data/anthropometric-sim-dimensionality-entropy-curve.csv",
+      "json": "data/anthropometric-sim-dimensionality-entropy-curve.json",
+      "parquet": "data/anthropometric-sim-dimensionality-entropy-curve.parquet",
+      "source_url": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/",
+      "date": "2026-12-04",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "anthropometric-sim-split-size-conflict-atlas",
+      "title": "Anthropometric Fit Simulation 2026: split-size-conflict-atlas",
+      "rows": 59,
+      "csv": "data/anthropometric-sim-split-size-conflict-atlas.csv",
+      "json": "data/anthropometric-sim-split-size-conflict-atlas.json",
+      "parquet": "data/anthropometric-sim-split-size-conflict-atlas.parquet",
+      "source_url": "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/",
+      "date": "2026-12-04",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "size-chart-report-2026",
+  "title": "Shopify Size Chart Report 2026 (aggregate results)",
+  "description": "Aggregate results of an automated audit of size charts, fit notes and model information on 829 Shopify fashion stores (107,138 sized products), run on 24 September 2026.",
+  "publisher": "Rendered Fits",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://www.renderedfits.com/size-chart-report-2026/",
+  "date": "2026-09-24",
+  "doi": "https://doi.org/10.5281/zenodo.24165866",
+  "citation": "Rendered Fits (2026). Shopify Size Chart Report 2026: what 829 fashion stores tell shoppers about size and fit. https://www.renderedfits.com/size-chart-report-2026/ doi:10.5281/zenodo.24165866",
+  "mirrors": [
+    "https://huggingface.co/datasets/renderedfits/shopify-size-chart-report-2026",
+    "https://www.kaggle.com/datasets/renderedfits/shopify-size-chart-report-2026"
+  ],
+  "columns": [
+    "metric",
+    "value",
+    "unit_of_analysis",
+    "note",
+    "sample",
+    "date",
+    "source",
+    "source_url"
+  ],
+  "rows": [
+    {
+      "metric": "Size chart readable as text on the page",
+      "value": 31.6,
+      "unit_of_analysis": "Store",
+      "note": "No chart problem found by the scanner",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "No size chart found",
+      "value": 27.7,
+      "unit_of_analysis": "Store",
+      "note": "No chart on product pages, guide pages or descriptions",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Size chart is an image",
+      "value": 27.1,
+      "unit_of_analysis": "Store",
+      "note": "Chart published as a picture",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Size chart loads only through a sizing app",
+      "value": 7.7,
+      "unit_of_analysis": "Store",
+      "note": "Chart injected by an app script",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Size chart loads after the page",
+      "value": 4.8,
+      "unit_of_analysis": "Store",
+      "note": "Guide or button present, no readable chart in the HTML",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Same size labelled different ways",
+      "value": 23.3,
+      "unit_of_analysis": "Store",
+      "note": "e.g. \"S\", \"Small\" and \"SM\" across products",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Sizes sold but missing from the chart",
+      "value": 9,
+      "unit_of_analysis": "Store",
+      "note": "A size on sale that the guide does not cover",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Readable charts in one unit only (cm or inches)",
+      "value": 47.7,
+      "unit_of_analysis": "Store with readable chart",
+      "note": "n = 262",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Fit notes on fewer than 30% of sized products",
+      "value": 78.9,
+      "unit_of_analysis": "Store",
+      "note": "\"true to size\", \"relaxed fit\", \"size up\" and similar",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "No fit notes on any sized product",
+      "value": 27.6,
+      "unit_of_analysis": "Store",
+      "note": "",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Sized products that say how they fit",
+      "value": 20.3,
+      "unit_of_analysis": "Product",
+      "note": "Weighted across 107,138 sized products",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Model's size or height never given",
+      "value": 73.8,
+      "unit_of_analysis": "Store",
+      "note": "",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Sized products that give the model's size or height",
+      "value": 10.3,
+      "unit_of_analysis": "Product",
+      "note": "Weighted across 107,138 sized products",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "Fit notes on 30%+ and model info on 20%+ of products",
+      "value": 7.2,
+      "unit_of_analysis": "Store",
+      "note": "Both basics covered",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    },
+    {
+      "metric": "A sizing app detected",
+      "value": 10.5,
+      "unit_of_analysis": "Store",
+      "note": "Kiwi Sizing 67 stores, True Fit 10, others 11",
+      "sample": "829 Shopify fashion stores with clothing sizes; 107,138 sized products",
+      "date": "2026-09-24",
+      "source": "Rendered Fits size chart audit",
+      "source_url": "https://www.renderedfits.com/size-chart-report-2026/"
+    }
+  ]
+}
