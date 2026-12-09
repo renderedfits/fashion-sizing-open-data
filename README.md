@@ -10,7 +10,7 @@ Open empirical benchmarks published by **[Rendered Fits Ltd](https://www.rendere
 
 > Each dataset describes its own sample and date. Do not combine figures across separate studies. For `uk-size-12-ranges-2026`, CC BY 4.0 covers Rendered Fits' calculated ranges and medians only; individual retailer figures belong to each retailer and remain on their source pages.
 
-## Included datasets (12 tables)
+## Included datasets (14 tables)
 
 | Dataset | Rows | Date | Zenodo DOI | Canonical page |
 | --- | ---: | --- | --- | --- |
@@ -23,6 +23,8 @@ Open empirical benchmarks published by **[Rendered Fits Ltd](https://www.rendere
 | `data/copilot-citations-grounding-queries-2026.csv` / `.parquet` | 27 | 2026-05-18/2026-11-17 | — | [Source](https://www.renderedfits.com/copilot-citations-fashion-study-2026/) |
 | `data/copilot-citations-cited-pages-2026.csv` / `.parquet` | 51 | 2026-05-18/2026-11-17 | — | [Source](https://www.renderedfits.com/copilot-citations-fashion-study-2026/) |
 | `data/outfit-suggestions-2026.csv` / `.parquet` | 188 | 2026-11-25 | — | [Source](https://www.renderedfits.com/outfit-suggestions-study-2026/) |
+| `data/january-fashion-returns-2027.csv` / `.parquet` | 150 | 2026-12-09 | — | [Source](https://www.renderedfits.com/january-fashion-returns-2027/) |
+| `data/q1-2027-shopify-ai-readiness-vertical-benchmarks.csv` / `.parquet` | 8 | 2026-12-09 | — | [Source](https://www.renderedfits.com/ai-readiness/) |
 | `data/anthropometric-sim-cross-brand-fit-failure-matrix.csv` / `.parquet` | 3,422 | 2026-12-04 | — | [Source](https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/) |
 | `data/anthropometric-sim-dimensionality-entropy-curve.csv` / `.parquet` | 5 | 2026-12-04 | — | [Source](https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/) |
 | `data/anthropometric-sim-split-size-conflict-atlas.csv` / `.parquet` | 59 | 2026-12-04 | — | [Source](https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/) |

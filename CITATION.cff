@@ -104,6 +104,20 @@ references:
     url: "https://www.renderedfits.com/outfit-suggestions-study-2026/"
     license: CC-BY-4.0
   - type: dataset
+    title: "January 2027 Fashion Returns & Return-Fee Index (150 UK, US & EU Retailers)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/january-fashion-returns-2027/"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Q1 2027 State of Shopify Fashion Size Charts & AI-Shopping Readiness (500 anonymised stores, 8 verticals)"
+    authors:
+      - name: "Rendered Fits"
+    year: 2026
+    url: "https://www.renderedfits.com/ai-readiness/"
+    license: CC-BY-4.0
+  - type: dataset
     title: "Anthropometric Fit Simulation 2026: cross-brand-fit-failure-matrix"
     authors:
       - name: "Rendered Fits"

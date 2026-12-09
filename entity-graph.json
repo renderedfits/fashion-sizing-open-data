@@ -1,0 +1,564 @@
+{
+  "$schema": "https://schema.org",
+  "schemaVersion": "1.0.0",
+  "generatedDate": "2026-12-09",
+  "canonicalOrigin": "https://www.renderedfits.com",
+  "organization": {
+    "@type": "Organization",
+    "@id": "https://www.renderedfits.com/#org",
+    "name": "Rendered Fits",
+    "legalName": "Rendered Fits Limited",
+    "alternateName": [
+      "RenderedFits",
+      "Rendered Fits Ltd"
+    ],
+    "url": "https://www.renderedfits.com/",
+    "foundingDate": "2025-12-19",
+    "description": "Size recommendations, Complete the Look (paid plans), AI-readable size charts and optional AI virtual try-on for Shopify fashion brands.",
+    "slogan": "See yourself in it.",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.renderedfits.com/Renderedfits-TM-2.png"
+    },
+    "image": "https://www.renderedfits.com/og-image.png",
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "name": "UK Companies House",
+        "propertyID": "companies-house-uk",
+        "value": "16922551",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/16922551"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "ICO registration",
+        "propertyID": "ico-uk",
+        "value": "ZC139559"
+      }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "50-54 Oswald Road",
+      "addressLocality": "Scunthorpe",
+      "addressRegion": "North Lincolnshire",
+      "postalCode": "DN15 7PQ",
+      "addressCountry": "GB"
+    },
+    "areaServed": "Worldwide",
+    "employee": [
+      {
+        "@type": "Person",
+        "name": "Sydney Stones",
+        "jobTitle": "Director",
+        "image": "https://www.renderedfits.com/media/team/sydney-stones.jpg"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.renderedfits.com/about/#sienna-stones",
+        "name": "Sienna Stones",
+        "jobTitle": "Director",
+        "image": "https://www.renderedfits.com/media/team/sienna-stones.jpg",
+        "url": "https://www.renderedfits.com/about/"
+      }
+    ],
+    "knowsAbout": [
+      {
+        "@type": "Thing",
+        "name": "Virtual dressing room",
+        "alternateName": [
+          "Virtual try-on",
+          "Virtual fitting room"
+        ],
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Virtual_dressing_room",
+          "https://www.wikidata.org/wiki/Q962716"
+        ]
+      },
+      {
+        "@type": "Thing",
+        "name": "Clothing sizes",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Clothing_sizes",
+          "https://www.wikidata.org/wiki/Q1075138"
+        ]
+      },
+      {
+        "@type": "Thing",
+        "name": "Shopify",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Shopify",
+          "https://www.wikidata.org/wiki/Q7501150"
+        ]
+      },
+      "size recommendation",
+      "size charts",
+      "AI fashion technology",
+      "fashion ecommerce returns",
+      "Shopify apps",
+      "Model Context Protocol",
+      "WebMCP"
+    ],
+    "sameAs": [
+      "https://find-and-update.company-information.service.gov.uk/company/16922551",
+      "https://www.linkedin.com/company/rendered-fits/",
+      "https://www.instagram.com/renderedfits/",
+      "https://x.com/renderedfits",
+      "https://www.crunchbase.com/organization/rendered-fits",
+      "https://apps.shopify.com/rendered-fits-virtual-try-on",
+      "https://apps.shopify.com/rendered-fits-ai-size-chart",
+      "https://github.com/renderedfits",
+      "https://huggingface.co/renderedfits",
+      "https://www.kaggle.com/renderedfits",
+      "https://doi.org/10.5281/zenodo.24165866",
+      "https://doi.org/10.5281/zenodo.24165871",
+      "https://doi.org/10.5281/zenodo.24165873",
+      "https://doi.org/10.5281/zenodo.24165875",
+      "https://doi.org/10.5281/zenodo.24465003"
+    ],
+    "subjectOf": [
+      {
+        "@type": "Article",
+        "headline": "Interview with Sienna Stones",
+        "url": "https://www.voguecollege.com/articles/london/meet-the-founder-transforming-online-shopping-with-virtual-try-on/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Vogue College of Fashion"
+        }
+      }
+    ]
+  },
+  "website": {
+    "@type": "WebSite",
+    "@id": "https://www.renderedfits.com/#website",
+    "url": "https://www.renderedfits.com/",
+    "name": "RenderedFits",
+    "alternateName": "Rendered Fits",
+    "inLanguage": "en-GB",
+    "publisher": {
+      "@id": "https://www.renderedfits.com/#org"
+    }
+  },
+  "softwareApplications": {
+    "flagship": {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.renderedfits.com/#app",
+      "name": "Rendered Fits",
+      "alternateName": "Rendered Fits: Sizing & Virtual Try-On",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Shopify",
+      "url": "https://www.renderedfits.com/rendered-fits-pricing/",
+      "installUrl": "https://apps.shopify.com/rendered-fits-virtual-try-on",
+      "publisher": {
+        "@id": "https://www.renderedfits.com/#org"
+      },
+      "description": "A Shopify app offering product-specific size recommendations, Complete the Look outfit sizing and optional AI-generated virtual try-on previews for fashion brands.",
+      "freePlan": false,
+      "commissionPercent": 0,
+      "extraImageFees": false,
+      "billingCurrency": "USD",
+      "billingCadence": "monthly",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": 39,
+        "highPrice": 999,
+        "offerCount": 4,
+        "offers": [
+          {
+            "@type": "Offer",
+            "id": "starter",
+            "name": "Starter monthly",
+            "price": "39",
+            "priceCurrency": "USD",
+            "trialDays": 7,
+            "trialTryOns": 25,
+            "monthlyTryOns": 100,
+            "selfServe": true,
+            "url": "https://apps.shopify.com/rendered-fits-virtual-try-on"
+          },
+          {
+            "@type": "Offer",
+            "id": "growth",
+            "name": "Growth monthly",
+            "price": "99",
+            "priceCurrency": "USD",
+            "trialDays": 7,
+            "trialTryOns": 25,
+            "monthlyTryOns": 300,
+            "selfServe": true,
+            "url": "https://apps.shopify.com/rendered-fits-virtual-try-on"
+          },
+          {
+            "@type": "Offer",
+            "id": "complete",
+            "name": "Complete monthly",
+            "price": "349",
+            "priceCurrency": "USD",
+            "trialDays": 7,
+            "trialTryOns": 50,
+            "monthlyTryOns": 1000,
+            "selfServe": true,
+            "url": "https://apps.shopify.com/rendered-fits-virtual-try-on"
+          },
+          {
+            "@type": "Offer",
+            "id": "enterprise",
+            "name": "Enterprise monthly",
+            "price": "999",
+            "priceCurrency": "USD",
+            "trialDays": 0,
+            "trialTryOns": 0,
+            "monthlyTryOns": 5000,
+            "selfServe": false,
+            "quotedByHand": true,
+            "url": "https://www.renderedfits.com/contact"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://apps.shopify.com/rendered-fits-virtual-try-on",
+        "https://www.renderedfits.com/rendered-fits-pricing/"
+      ]
+    },
+    "aiSizeChart": {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.renderedfits.com/ai-size-chart/#app",
+      "name": "Rendered Fits AI Size Chart",
+      "alternateName": "AI Size Chart",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Shopify",
+      "url": "https://www.renderedfits.com/ai-size-chart/",
+      "installUrl": "https://apps.shopify.com/rendered-fits-ai-size-chart",
+      "publisher": {
+        "@id": "https://www.renderedfits.com/#org"
+      },
+      "description": "Reads a Shopify store's existing size charts and verbatim fit, model, fabric and care facts, publishing labelled measurements into Shopify product data and Schema.org markup for Meta Muse, ChatGPT and Google AI Mode.",
+      "freePlan": true,
+      "renderCogsGbp": 0,
+      "usesGenerativeAi": false,
+      "commissionPercent": 0,
+      "billingCurrency": "USD",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": 0,
+        "highPrice": 149,
+        "offerCount": 4,
+        "offers": [
+          {
+            "@type": "Offer",
+            "id": "free",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "productLimit": 5,
+            "trialDays": 0,
+            "url": "https://apps.shopify.com/rendered-fits-ai-size-chart"
+          },
+          {
+            "@type": "Offer",
+            "id": "plus",
+            "name": "Plus",
+            "price": "19",
+            "priceCurrency": "USD",
+            "productLimit": 500,
+            "trialDays": 7,
+            "url": "https://apps.shopify.com/rendered-fits-ai-size-chart"
+          },
+          {
+            "@type": "Offer",
+            "id": "pro",
+            "name": "Pro",
+            "price": "49",
+            "priceCurrency": "USD",
+            "productLimit": 2500,
+            "trialDays": 7,
+            "url": "https://apps.shopify.com/rendered-fits-ai-size-chart"
+          },
+          {
+            "@type": "Offer",
+            "id": "scale",
+            "name": "Scale",
+            "price": "149",
+            "priceCurrency": "USD",
+            "productLimit": 25000,
+            "trialDays": 7,
+            "url": "https://apps.shopify.com/rendered-fits-ai-size-chart"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://apps.shopify.com/rendered-fits-ai-size-chart",
+        "https://www.renderedfits.com/ai-size-chart/"
+      ]
+    }
+  },
+  "mcpEndpoints": [
+    {
+      "@type": "WebAPI",
+      "@id": "https://mcp.renderedfits.com/#server",
+      "name": "Rendered Fits Shopper Sizing MCP Server",
+      "url": "https://mcp.renderedfits.com/mcp",
+      "documentation": "https://www.renderedfits.com/mcp-server/#shopper-sizing-server",
+      "transport": "streamable-http",
+      "authentication": "none",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@id": "https://www.renderedfits.com/#org"
+      },
+      "tools": [
+        "recommend_size",
+        "get_fit_details",
+        "sizing_coverage"
+      ]
+    },
+    {
+      "@type": "WebAPI",
+      "@id": "https://www.renderedfits.com/mcp-server/#software",
+      "name": "Rendered Fits Open Fashion Sizing Data MCP Server",
+      "url": "https://www.renderedfits.com/mcp",
+      "documentation": "https://www.renderedfits.com/mcp-server/",
+      "transport": "streamable-http",
+      "protocolVersions": [
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ],
+      "authentication": "none",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@id": "https://www.renderedfits.com/#org"
+      },
+      "tools": [
+        "convert_clothing_size",
+        "list_size_tables",
+        "search_fashion_statistics",
+        "list_open_datasets",
+        "get_ai_crawler_benchmark",
+        "check_ai_crawler_access",
+        "compare_brand_size",
+        "convert_brand_size",
+        "audit_store_ai_readiness",
+        "lookup_uk_return_fees",
+        "audit_shopify_size_chart",
+        "about_rendered_fits"
+      ]
+    }
+  ],
+  "openDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.renderedfits.com/open-data/#catalog",
+    "url": "https://www.renderedfits.com/open-data/",
+    "catalogJson": "https://www.renderedfits.com/open-data/catalog.json",
+    "statisticsJson": "https://www.renderedfits.com/open-data/statistics.json",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "datasets": [
+      {
+        "id": "size-chart-report-2026",
+        "@id": "https://www.renderedfits.com/size-chart-report-2026/#dataset",
+        "url": "https://www.renderedfits.com/size-chart-report-2026/",
+        "doi": "https://doi.org/10.5281/zenodo.24165866",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24165866",
+          "https://huggingface.co/datasets/renderedfits/shopify-size-chart-report-2026",
+          "https://www.kaggle.com/datasets/renderedfits/shopify-size-chart-report-2026"
+        ]
+      },
+      {
+        "id": "sizing-by-category-2026",
+        "@id": "https://www.renderedfits.com/open-data/#sizing-by-category",
+        "url": "https://www.renderedfits.com/virtual-try-on-for/#data",
+        "doi": "https://doi.org/10.5281/zenodo.24165871",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24165871",
+          "https://huggingface.co/datasets/renderedfits/shopify-sizing-by-category-2026",
+          "https://www.kaggle.com/datasets/renderedfits/shopify-product-sizing-info-by-category-2026"
+        ]
+      },
+      {
+        "id": "ai-sizing-study-2026",
+        "@id": "https://www.renderedfits.com/ai-sizing-study-2026/#dataset",
+        "url": "https://www.renderedfits.com/ai-sizing-study-2026/",
+        "doi": "https://doi.org/10.5281/zenodo.24165873",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24165873",
+          "https://huggingface.co/datasets/renderedfits/ai-sizing-study-2026",
+          "https://www.kaggle.com/datasets/renderedfits/ai-sizing-study-2026-anonymised"
+        ]
+      },
+      {
+        "id": "uk-size-12-ranges-2026",
+        "@id": "https://www.renderedfits.com/uk-size-12-measurements/#dataset",
+        "url": "https://www.renderedfits.com/uk-size-12-measurements/",
+        "doi": "https://doi.org/10.5281/zenodo.24165875",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24165875",
+          "https://huggingface.co/datasets/renderedfits/uk-size-12-measurements-2026",
+          "https://www.kaggle.com/datasets/renderedfits/uk-womens-size-12-measurements-2026"
+        ]
+      },
+      {
+        "id": "ai-crawler-access-shopify-fashion-2026",
+        "@id": "https://www.renderedfits.com/ai-crawler-access-fashion-2026/#dataset",
+        "url": "https://www.renderedfits.com/ai-crawler-access-fashion-2026/",
+        "doi": "https://doi.org/10.5281/zenodo.24465003",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24465003",
+          "https://huggingface.co/datasets/renderedfits/ai-crawler-access-fashion-2026",
+          "https://www.kaggle.com/datasets/renderedfits/ai-crawler-access-in-fashion-ecommerce-2026"
+        ]
+      },
+      {
+        "id": "copilot-citations-fashion-study-2026",
+        "@id": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/#dataset",
+        "url": "https://www.renderedfits.com/copilot-citations-fashion-study-2026/",
+        "doi": null,
+        "sameAs": []
+      },
+      {
+        "id": "outfit-suggestions-study-2026",
+        "@id": "https://www.renderedfits.com/outfit-suggestions-study-2026/#dataset",
+        "url": "https://www.renderedfits.com/outfit-suggestions-study-2026/",
+        "doi": null,
+        "sameAs": []
+      },
+      {
+        "id": "anthropometric-fit-simulation-2026",
+        "@id": "https://www.renderedfits.com/anthropometric-fit-simulation-2026/#dataset",
+        "url": "https://www.renderedfits.com/anthropometric-fit-simulation-2026/",
+        "doi": null,
+        "sameAs": []
+      }
+    ]
+  },
+  "constellationSurfaces": {
+    "github": {
+      "org": "https://github.com/renderedfits",
+      "repositories": [
+        {
+          "name": "renderedfits/fashion-sizing-open-data",
+          "url": "https://github.com/renderedfits/fashion-sizing-open-data",
+          "licence": "CC-BY-4.0 AND MIT",
+          "status": "existing_refresh_ready"
+        },
+        {
+          "name": "renderedfits/webmcp-fashion-sizing",
+          "url": "https://github.com/renderedfits/webmcp-fashion-sizing",
+          "licence": "MIT AND CC-BY-4.0",
+          "status": "bundle_ready"
+        },
+        {
+          "name": "renderedfits/shopify-os2-size-chart-schema",
+          "url": "https://github.com/renderedfits/shopify-os2-size-chart-schema",
+          "licence": "MIT",
+          "status": "bundle_ready"
+        }
+      ]
+    },
+    "huggingface": {
+      "org": "https://huggingface.co/renderedfits",
+      "dataset": "https://huggingface.co/datasets/renderedfits/open-fashion-sizing-benchmarks",
+      "space": "https://huggingface.co/spaces/renderedfits/brand-size-converter-explorer"
+    },
+    "kaggle": {
+      "profile": "https://www.kaggle.com/renderedfits",
+      "dataset": "https://www.kaggle.com/datasets/renderedfits/open-fashion-sizing-benchmarks-2026"
+    },
+    "zenodo": {
+      "verifiedDois": [
+        "10.5281/zenodo.24165866",
+        "10.5281/zenodo.24165871",
+        "10.5281/zenodo.24165873",
+        "10.5281/zenodo.24165875",
+        "10.5281/zenodo.24465003"
+      ],
+      "stagedPayloads": "dist/constellation/zenodo-payloads/"
+    },
+    "npm": {
+      "scope": "@renderedfits",
+      "packages": [
+        {
+          "name": "@renderedfits/webmcp-fashion-sizing",
+          "url": "https://www.npmjs.com/package/@renderedfits/webmcp-fashion-sizing",
+          "status": "bundle_ready"
+        },
+        {
+          "name": "@renderedfits/shopify-os2-size-chart-schema",
+          "url": "https://www.npmjs.com/package/@renderedfits/shopify-os2-size-chart-schema",
+          "status": "bundle_ready"
+        }
+      ]
+    },
+    "pypi": {
+      "packages": [
+        {
+          "name": "fashion-sizing-benchmarks",
+          "url": "https://pypi.org/project/fashion-sizing-benchmarks/",
+          "status": "bundle_ready"
+        }
+      ]
+    },
+    "mcpRegistries": {
+      "officialRegistry": "https://registry.modelcontextprotocol.io",
+      "smithery": "https://smithery.ai",
+      "glama": "https://glama.ai/mcp/servers",
+      "manifest": "dist/constellation/mcp-registry/server.json"
+    }
+  },
+  "wikidataReadiness": {
+    "qid": null,
+    "status": "ready_for_submission",
+    "note": "No Wikidata QID exists yet. Claims below are sourced exclusively from public primary registers and peer-citable publications.",
+    "proposedClaims": {
+      "label_en": "Rendered Fits",
+      "description_en": "British software company building sizing and virtual try-on apps for Shopify fashion brands",
+      "P31_instance_of": "Q4830453 (business)",
+      "P17_country": "Q145 (United Kingdom)",
+      "P571_inception": "2025-12-19",
+      "P856_official_website": "https://www.renderedfits.com/",
+      "P2622_uk_companies_house_id": "16922551",
+      "P159_headquarters_location": "Q735664 (Scunthorpe)",
+      "P452_industry": "Q7397 (software), Q12684 (fashion)",
+      "P2037_github_username": "renderedfits",
+      "P4264_linkedin_company_id": "rendered-fits",
+      "P2002_x_username": "renderedfits",
+      "P2003_instagram_username": "renderedfits",
+      "P973_described_at_url": "https://www.voguecollege.com/articles/london/meet-the-founder-transforming-online-shopping-with-virtual-try-on/"
+    }
+  },
+  "validationRules": {
+    "canonicalOrgId": "https://www.renderedfits.com/#org",
+    "canonicalWebsiteId": "https://www.renderedfits.com/#website",
+    "canonicalFlagshipAppId": "https://www.renderedfits.com/#app",
+    "canonicalAiSizeChartAppId": "https://www.renderedfits.com/ai-size-chart/#app",
+    "flagshipExpectedPricesUsd": [
+      39,
+      99,
+      349,
+      999
+    ],
+    "aiSizeChartExpectedPricesUsd": [
+      0,
+      19,
+      49,
+      149
+    ],
+    "bannedFlagshipOfferNames": [
+      "Free",
+      "Free monthly",
+      "Launch",
+      "Launch monthly",
+      "Scale",
+      "Professional"
+    ],
+    "bannedPricingPatterns": [
+      "Launch\\s+\\$49/month",
+      "(?:Starter|Growth|Scale|Professional)\\s+£(?:249|449|749|1,249)/month",
+      "\\$0\\.(?:50|35)\\s+per\\s+extra",
+      "Extra\\s+(?:images|try-ons)[^.]{0,20}\\$0\\.(?:50|35)",
+      "(?:Start|Try|Install)\\s+(?:Rendered\\s+Fits\\s+)?free\\b(?!\\s+trial)",
+      "Rendered\\s+Fits\\s+Free\\b",
+      "1\\s+product,\\s+5\\s+try-ons"
+    ]
+  }
+}
