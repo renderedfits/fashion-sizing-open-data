@@ -3,11 +3,16 @@
   "publisher": "Rendered Fits Ltd",
   "licence": "CC BY 4.0 for data; MIT for code",
   "catalog": "https://www.renderedfits.com/open-data/",
+  "entity_graph_date": "2026-12-09",
   "mcp_endpoints": [
     "https://mcp.renderedfits.com/mcp",
     "https://www.renderedfits.com/mcp"
   ],
+  "mcp_open_data_version": "1.3.0",
+  "mcp_open_data_tools_count": 15,
   "includes_track1_simulation": true,
+  "includes_january_returns_2027": true,
+  "includes_ai_readiness_2027": true,
   "tables": [
     {
       "id": "size-chart-report-2026",
@@ -114,6 +119,30 @@
       "parquet": "data/outfit-suggestions-2026.parquet",
       "source_url": "https://www.renderedfits.com/outfit-suggestions-study-2026/",
       "date": "2026-11-25",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "january-fashion-returns-2027",
+      "title": "January 2027 Fashion Returns & Return-Fee Index (150 UK, US & EU Retailers)",
+      "rows": 150,
+      "csv": "data/january-fashion-returns-2027.csv",
+      "json": "data/january-fashion-returns-2027.json",
+      "parquet": "data/january-fashion-returns-2027.parquet",
+      "source_url": "https://www.renderedfits.com/january-fashion-returns-2027/",
+      "date": "2026-12-09",
+      "doi": "",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "q1-2027-shopify-ai-readiness-vertical-benchmarks",
+      "title": "Q1 2027 State of Shopify Fashion Size Charts & AI-Shopping Readiness (500 anonymised stores, 8 verticals)",
+      "rows": 8,
+      "csv": "data/q1-2027-shopify-ai-readiness-vertical-benchmarks.csv",
+      "json": "data/q1-2027-shopify-ai-readiness-vertical-benchmarks.json",
+      "parquet": "data/q1-2027-shopify-ai-readiness-vertical-benchmarks.parquet",
+      "source_url": "https://www.renderedfits.com/ai-readiness/",
+      "date": "2026-12-09",
       "doi": "",
       "licence": "CC BY 4.0"
     },

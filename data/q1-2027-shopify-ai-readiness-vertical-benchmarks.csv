@@ -1,0 +1,9 @@
+vertical,sampled_stores,live_robots_readable,live_product_readable,edge_rate_limited_429,blocks_gptbot_count,blocks_gptbot_pct,blocks_oai_searchbot_count,blocks_oai_searchbot_pct,blocks_claudebot_count,blocks_claudebot_pct,blocks_perplexitybot_count,blocks_perplexitybot_pct,has_llms_txt_count,has_llms_txt_pct,llms_txt_sizing_count,llms_txt_sizing_pct,source_url,date
+Luxury,23,15,0,23,0,0,0,0,0,0,0,0,15,100,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Womenswear,228,41,2,219,3,7.3,0,0,2,4.9,0,0,35,85.4,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Menswear,66,13,2,63,0,0,0,0,0,0,0,0,13,100,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Activewear,37,3,0,37,0,0,0,0,0,0,0,0,3,100,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Denim,23,11,1,19,0,0,0,0,0,0,0,0,8,72.7,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Footwear,19,15,0,14,0,0,0,0,0,0,0,0,10,66.7,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Knitwear,33,17,1,31,1,5.9,0,0,1,5.9,0,0,14,82.4,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
+Bridal,71,4,0,69,1,25,0,0,1,25,0,0,2,50,0,0,https://www.renderedfits.com/ai-readiness/,2026-12-09
