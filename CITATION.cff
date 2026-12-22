@@ -10,7 +10,7 @@ abstract: >-
   size-chart audits, product-description sizing coverage by category, AI shopping
   assistant sizing availability, AI crawler access across Shopify fashion stores,
   UK women's size measurement spreads, Copilot AI citations, storefront outfit
-  suggestions, and GPU anthropometric split-size simulations.
+  suggestions, and how often measured women fall between sizes on 58 brands' charts.
 authors:
   - name: "Rendered Fits Ltd"
     website: "https://www.renderedfits.com/"
@@ -118,23 +118,16 @@ references:
     url: "https://www.renderedfits.com/ai-readiness/"
     license: CC-BY-4.0
   - type: dataset
-    title: "Anthropometric Fit Simulation 2026: cross-brand-fit-failure-matrix"
+    title: "Women between sizes 2026: 58 brands"
     authors:
       - name: "Rendered Fits"
     year: 2026
-    url: "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/"
+    url: "https://www.renderedfits.com/women-between-sizes-2026/"
     license: CC-BY-4.0
   - type: dataset
-    title: "Anthropometric Fit Simulation 2026: dimensionality-entropy-curve"
+    title: "Women between sizes 2026: 1,485 brand pairs"
     authors:
       - name: "Rendered Fits"
     year: 2026
-    url: "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/"
-    license: CC-BY-4.0
-  - type: dataset
-    title: "Anthropometric Fit Simulation 2026: split-size-conflict-atlas"
-    authors:
-      - name: "Rendered Fits"
-    year: 2026
-    url: "https://www.renderedfits.com/open-data/datasets/anthropometric-fit-simulation-2026/"
+    url: "https://www.renderedfits.com/women-between-sizes-2026/"
     license: CC-BY-4.0
